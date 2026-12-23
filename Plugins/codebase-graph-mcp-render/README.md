@@ -78,4 +78,4 @@ Render 免费实例适合试验，存在休眠、冷启动、临时文件系统�
 
 原生图谱查询能力来自 [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)。本项目提供适配代码和部署方法，不是上游官方托管服务。
 
-模板适配代码使用 MIT 许可。上游 MIT 许可及依赖声明保留在 `backend/native/`。发布自行编译的二进制时，保留对应版本的许可和第三方声明。
+模板原创适配代码使用 [MITNC-1.0](LICENSE) 许可。上游 MIT 许可及依赖声明保留在 `backend/native/`。发布自行编译的二进制时，保留对应版本的许可和第三方声明。
